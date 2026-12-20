@@ -1,252 +1,305 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Siqi Gu (顾思琦)</title>
-<meta name="description" content="Siqi Gu (顾思琦) — Ph.D. in Software Engineering, Nanjing University. Research on LLM-based software testing, search-based software testing, and AI evaluation.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🀄</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siqi Gu (顾思琦) · Software Engineering</title>
+  <meta name="description" content="Siqi Gu studies automated software testing, program repair and generative AI reliability. Incoming HIIT Postdoctoral Fellow at Aalto University from March 2027.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/circuit.css">
+  <link rel="stylesheet" href="css/paper-reader.css">
+  <link rel="stylesheet" href="css/pdf-viewer.css">
 </head>
-<body>
-
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top">Siqi Gu <span class="cn">顾思琦</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="site-nav" id="siteNav">
-      <a href="#about">About</a>
-      <a href="#news">News</a>
-      <a href="#education">Education</a>
-      <a href="#publications">Publications</a>
-      <a href="#research">Research</a>
-      <a href="#honors">Honors</a>
-      <a href="#contact">Contact</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="layout wrap">
+  <aside>
+    <div class="identity">
+      <a class="portrait" href="#top" aria-label="Siqi Gu, top of page">
+        <img src="assets/profile.jpg" width="720" height="760" alt="Portrait of Siqi Gu">
+      </a>
+      <div>
+        <h1>Siqi Gu <span lang="zh-Hans">顾思琦</span></h1>
+        <p>Incoming HIIT Postdoctoral Fellow<br>Aalto University · March 2027</p>
+        <a class="profile-email" href="mailto:sikygu@163.com">sikygu@163.com</a>
+      </div>
+    </div>
+    <div class="profile-links">
+      <a href="https://scholar.google.com/citations?user=6x-EexEAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+        Google Scholar
+      </a>
+      <a href="https://github.com/sikygu" target="_blank" rel="noopener">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+    <nav id="siteNav" aria-label="Main navigation">
+      <a href="#about"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>About</a>
+      <a href="#publications"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Publications</a>
+      <a href="#research"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg>Research</a>
+      <a href="#news"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></svg>News</a>
+      <a href="#education"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>Experience</a>
+      <a href="#honors"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>Honors</a>
+      <a href="#contact"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Contact</a>
     </nav>
-  </div>
-</header>
-
-<main id="main">
-
-  <section id="top" class="hero wrap">
-    <div class="hero-photo">
-      <img src="assets/profile.jpg" alt="Portrait of Siqi Gu" width="220" height="220">
+    <div class="sidebar-end">
+      <div class="visitor-box" title="Unique visitors to the live site">
+        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 21a8 8 0 0 0-16 0"/>
+          <circle cx="10" cy="8" r="5"/>
+          <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/>
+        </svg>
+        <span>Unique visitors</span>
+        <strong id="busuanzi_value_site_uv" aria-live="polite">—</strong>
+      </div>
+      <button type="button" class="motion-control" hidden aria-label="Pause background animation">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+          <path class="pause" d="M4 3h2.6v10H4zm5.4 0H12v10H9.4z"/>
+          <path class="play" d="M4 2.5v11L13 8z"/>
+        </svg>
+      </button>
     </div>
-    <div class="hero-text">
-      <p class="eyebrow">Ph.D., Software Engineering</p>
-      <h1>Siqi Gu <span class="cn">顾思琦</span></h1>
-      <p class="hero-affil">School of Intelligent Software and Engineering, Nanjing University</p>
-      <p class="hero-summary">
-        I work on intelligent software testing, LLM-based software engineering, and AI evaluation —
-        with a focus on LLM-assisted unit test generation, search-based software testing (SBST),
-        and automated testing for AI-based (multi-modal / text-to-image) software. My work has
-        appeared in <strong>ACM&nbsp;TOSEM</strong>, <strong>ISSTA</strong>, and <strong>IEEE&nbsp;QRS</strong>.
-      </p>
-      <ul class="hero-links">
-        <li><a href="mailto:sikygu@163.com">Email</a></li>
-        <li><a href="https://scholar.google.com/citations?user=6x-EexEAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-        <li><a href="https://github.com/sikygu" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="assets/Siqi_Gu_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
-      </ul>
+  </aside>
+  <main id="main">
+    <section id="about">
+      <div class="heading"><h2>About me</h2></div>
+      <div class="prose">
+        <p>I will join Aalto University as a HIIT Postdoctoral Fellow in March 2027, working with Prof. <a href="https://www.aalto.fi/en/people/haoye-tian" target="_blank" rel="noopener">Haoye Tian</a>.
+          I received my PhD in Software Engineering from Nanjing University under the supervision of Prof. <a href="https://software.nju.edu.cn/zychen/" target="_blank" rel="noopener">Zhenyu Chen</a> and spent a year at University College London working with Prof. <a href="https://earlbarr.com/" target="_blank" rel="noopener">Earl T. Barr</a>.
+          I study automated software testing, program repair and the reliability of generative AI. I serve as a reviewer for <em>IEEE Transactions on Software Engineering</em> (TSE).</p>
+      </div>
+    </section>
+    <section id="publications">
+    <div class="heading"><h2>Publications</h2><label class="search"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input type="search" id="paperSearch" placeholder="Find a paper" aria-label="Search publications by title, author, year or venue"></label></div>
+    <div class="filters" hidden>
+      <button type="button" data-show="all" aria-pressed="true">All</button>
+      <button type="button" data-show="published" aria-pressed="false">Published &amp; accepted</button>
+      <button type="button" data-show="draft" aria-pressed="false">Preprints &amp; manuscripts</button>
     </div>
-  </section>
+    <div class="paper-group" data-group="published">
+      <h3>Published &amp; accepted</h3>
 
-  <section id="about" class="section wrap">
-    <h2>About</h2>
-    <p>
-      I am a Ph.D. graduate (2026) from the School of Intelligent Software and Engineering at
-      Nanjing University, where I was supervised by Prof. Zhenyu Chen. My research sits at the
-      intersection of software testing and large language models: I build methods that make
-      LLM-generated tests more reliable, compare and combine LLMs with search-based software
-      testing (SBST), and design testing techniques for AI-based software such as multi-modal
-      and text-to-image systems.
-    </p>
-    <p>
-      During my Ph.D., I spent a year (Feb 2025 – Feb 2026) as a visiting researcher at
-      University College London, working with Prof. Earl T. Barr on search-based software
-      testing and LLM-based unit test generation. I completed my Ph.D. in September 2026 and
-      am now looking for postdoctoral research opportunities and open to new collaborations in
-      software engineering, LLM4SE, and software testing.
-    </p>
-  </section>
+    <article id="testart" class="paper">
+      <div class="paper-tag">TOSEM 2026</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1145/3844945" target="_blank" rel="noopener">TestART: Improving LLM-based Unit Testing via Co-evolution of Automated Generation and Repair Iteration</a></h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Quanjun Zhang, Kecheng Li, Chunrong Fang, Fangyuan Tian, Liuchuan Zhu, Jianyi Zhou, Zhenyu Chen</p>
+        <p class="venue">ACM Transactions on Software Engineering and Methodology · Online first, 2026</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1145/3844945" target="_blank" rel="noopener">Paper</a> · <a href="https://arxiv.org/abs/2408.03095" target="_blank" rel="noopener">Preprint</a> · <a href="https://github.com/sikygu/TestART" target="_blank" rel="noopener">Code</a></div>
+      </div>
+    </article>
+    <article id="actesting" class="paper">
+      <div class="paper-tag">TOSEM 2026</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1145/3768581" target="_blank" rel="noopener">ACTesting: Automated Cross-Modal Testing Method of Text-to-Image Software</a></h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Chunrong Fang, Quanjun Zhang, Zhenyu Chen</p>
+        <p class="venue">ACM Transactions on Software Engineering and Methodology 35(7), Article 183, 2026</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1145/3768581" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/sikygu/ACTesting" target="_blank" rel="noopener">Code</a></div>
+      </div>
+    </article>
+    <article id="attnprobe" class="paper">
+      <div class="paper-tag">QRS 2026</div>
+      <div class="citation">
+        <h3>AttnProbe: Steering LLM Attention for Unit Test Generation via Coverage-Guided Pruning and Mutation Feedback</h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Jiawei Liu, Zhaowei Zong, Quanjun Zhang, Zhenyu Chen</p>
+        <p class="venue">International Conference on Software Quality, Reliability and Security, 2026 · Accepted</p>
 
-  <section id="news" class="section wrap">
-    <h2>News</h2>
-    <ul class="news-list">
-      <li><span class="news-date">2026.09</span> <span class="news-text">Completed my Ph.D. in Software Engineering at Nanjing University.</span></li>
-      <li><span class="news-date">2026</span> <span class="news-text"><em>“ACTesting: Automated Cross-Modal Testing Method of Text-to-Image Software”</em> published in <strong>ACM TOSEM</strong>.</span></li>
-      <li><span class="news-date">2026</span> <span class="news-text"><em>“TestART: Improving LLM-based Unit Testing via Co-evolution of Automated Generation and Repair Iteration”</em> accepted at <strong>ACM TOSEM</strong>.</span></li>
-      <li><span class="news-date">2025.02 – 2026.02</span> <span class="news-text">Visiting researcher at University College London, hosted by Prof. Earl T. Barr.</span></li>
-      <li><span class="news-date">2025</span> <span class="news-text">Co-authored empirical study on fine-tuning LLMs for unit testing, accepted at <strong>ISSTA</strong> (Proc. ACM Softw. Eng.).</span></li>
-      <li><span class="news-date">2023</span> <span class="news-text">Awarded the National Scholarship for Doctoral Students.</span></li>
-    </ul>
-  </section>
+      </div>
+    </article>
+    <article id="fine-tuning" class="paper">
+      <div class="paper-tag">ISSTA 2025</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1145/3728951" target="_blank" rel="noopener">A Large-Scale Empirical Study on Fine-Tuning Large Language Models for Unit Testing</a></h3>
+        <p class="authors">Ye Shang†, Quanjun Zhang†, Chunrong Fang, <strong>Siqi Gu</strong>, Jianyi Zhou, Zhenyu Chen</p>
+        <p class="venue">Proceedings of the ACM on Software Engineering 2 (ISSTA), 1678–1700, 2025</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1145/3728951" target="_blank" rel="noopener">Paper</a></div>
+      </div>
+    </article>
+    <article id="rgbt" class="paper">
+      <div class="paper-tag">IVC 2023</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1016/j.imavis.2023.104631" target="_blank" rel="noopener">A Unified RGB-T Crowd Counting Learning Framework</a></h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Zhichao Lian</p>
+        <p class="venue">Image and Vision Computing 131, 104631, 2023</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1016/j.imavis.2023.104631" target="_blank" rel="noopener">Paper</a></div>
+      </div>
+    </article>
+    <article id="reuse" class="paper">
+      <div class="paper-tag">QRS-C 2023</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1109/QRS-C60940.2023.00022" target="_blank" rel="noopener">Test Case Reuse Method Based on Deep Semantic Matching</a></h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Zhibiao Liu, Qiaoqing Liang, Zhimin Deng, Xiangyu Xiao</p>
+        <p class="venue">IEEE International Conference on Software Quality, Reliability and Security Companion, 2023</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1109/QRS-C60940.2023.00022" target="_blank" rel="noopener">Paper</a></div>
+      </div>
+    </article>
+    <article id="dvtest" class="paper">
+      <div class="paper-tag">DSA 2023</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1109/DSA59317.2023.00012" target="_blank" rel="noopener">DVTest: Deep Neural Network Visualization Testing Framework</a></h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Zhaowei Zong, Fangyuan Tian, Zhenyu Chen</p>
+        <p class="venue">International Conference on Dependable Systems and Their Applications, 2023</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1109/DSA59317.2023.00012" target="_blank" rel="noopener">Paper</a></div>
+      </div>
+    </article>
+    <article id="metaa" class="paper">
+      <div class="paper-tag">QRS 2022</div>
+      <div class="citation">
+        <h3><a href="https://doi.org/10.1109/QRS57517.2022.00104" target="_blank" rel="noopener">MetaA: Multi-Dimensional Evaluation of Testing Ability via Adversarial Examples in Deep Learning</a></h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Jiawei Liu, Zhanwei Hui, Wenhong Liu, Zhenyu Chen</p>
+        <p class="venue">IEEE International Conference on Software Quality, Reliability and Security, 1004–1013, 2022</p>
+        <div class="paper-links">
+      <a href="https://doi.org/10.1109/QRS57517.2022.00104" target="_blank" rel="noopener">Paper</a></div>
+      </div>
+    </article>
+    </div>
+    <div class="paper-group" data-group="draft">
+      <h3>Preprints &amp; manuscripts</h3>
 
-  <section id="education" class="section wrap">
-    <h2>Education</h2>
-    <ul class="timeline">
-      <li>
-        <div class="timeline-date">2022.09 – 2026.09</div>
-        <div class="timeline-content">
-          <h3>Ph.D. in Software Engineering</h3>
-          <p class="timeline-org">Nanjing University — School of Intelligent Software and Engineering</p>
-          <p>Supervised by Prof. Zhenyu Chen. Completed a one-year research exchange at University
-          College London (UCL), working with Prof. Earl T. Barr on search-based software testing
-          and LLM-based unit test generation (Feb 2025 – Feb 2026).</p>
+    <article id="summit" class="paper">
+      <div class="paper-tag">EMSE</div>
+      <div class="citation">
+        <h3>SUMMIT: Search-based Unit Test Generation Improved by Large Language Model Integration</h3>
+        <p class="authors"><strong>Siqi Gu</strong>†, Kecheng Li†, Quanjun Zhang, Chenxi He, Qiyuan Cao, Chunrong Fang, Zhenyu Chen</p>
+        <p class="venue">Empirical Software Engineering · Manuscript</p>
+        <div class="paper-links">
+      <a href="https://github.com/sikygu/SUMMIT" target="_blank" rel="noopener">Code</a></div>
+      </div>
+    </article>
+    <article id="selection" class="paper">
+      <div class="paper-tag">IEEE TSE</div>
+      <div class="citation">
+        <h3>No More Guesswork: Feature-Guided Paradigm Selection for Automated Unit Test Generation</h3>
+        <p class="authors"><strong>Siqi Gu</strong>, Kecheng Li, Quanjun Zhang, Xingyi Peng, Ye Shang, Chunrong Fang, Earl T. Barr, Zhenyu Chen</p>
+        <p class="venue">IEEE Transactions on Software Engineering · Manuscript</p>
+        <div class="paper-links">
+      <a href="https://github.com/sikygu/Nomoreguesswork" target="_blank" rel="noopener">Code</a></div>
+      </div>
+    </article>
+    <article id="testbench" class="paper">
+      <div class="paper-tag">FCS</div>
+      <div class="citation">
+        <h3><a href="https://arxiv.org/abs/2409.17561" target="_blank" rel="noopener">TestBench: Evaluating Class-Level Test Case Generation Capability of Large Language Models</a></h3>
+        <p class="authors">Quanjun Zhang, Ye Shang, Chunrong Fang, <strong>Siqi Gu</strong>, Shengcheng Yu, Jianyi Zhou, Zhenyu Chen</p>
+        <p class="venue">Frontiers of Computer Science · Manuscript, earlier version on arXiv:2409.17561</p>
+        <div class="paper-links">
+      <a href="https://arxiv.org/abs/2409.17561" target="_blank" rel="noopener">Preprint</a></div>
+      </div>
+    </article>
+    <article id="agents" class="paper">
+      <div class="paper-tag">arXiv 2026</div>
+      <div class="citation">
+        <h3><a href="https://arxiv.org/abs/2607.09101" target="_blank" rel="noopener">Multi-Agent LLM Collaboration for Unit Test Generation via Human-Testing-Inspired Workflows</a></h3>
+        <p class="authors">Quanjun Zhang, Ye Shang, <strong>Siqi Gu</strong>, Jianyi Zhou, Chunrong Fang, Zhenyu Chen, Liang Xiao</p>
+        <p class="venue">arXiv:2607.09101, 2026</p>
+        <div class="paper-links">
+      <a href="https://arxiv.org/abs/2607.09101" target="_blank" rel="noopener">Preprint</a></div>
+      </div>
+    </article>
+    <article id="survey" class="paper">
+      <div class="paper-tag">arXiv 2025</div>
+      <div class="citation">
+        <h3><a href="https://arxiv.org/abs/2506.15227" target="_blank" rel="noopener">Large Language Models for Unit Testing: A Systematic Literature Review</a></h3>
+        <p class="authors">Quanjun Zhang, Chunrong Fang, <strong>Siqi Gu</strong>, Ye Shang, Zhenyu Chen, Liang Xiao</p>
+        <p class="venue">arXiv:2506.15227, 2025</p>
+        <div class="paper-links">
+      <a href="https://arxiv.org/abs/2506.15227" target="_blank" rel="noopener">Preprint</a></div>
+      </div>
+    </article>
+    </div>
+    <p role="status" id="empty" hidden>No papers match your search. <button id="clear">Clear filters</button></p>
+    <div class="contributions">† Equal contribution</div>
+  </section>
+    <section id="research"><div class="heading"><h2>Research projects</h2></div><div class="project-list">
+      <article class="project">
+        <div class="pictogram"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6a9 9 0 0 0-9 9V3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg></div>
+        <div class="project-info">
+          <h3>TestART</h3>
+          <h4>Repairing generated tests</h4>
+          <p>TestART fixes errors in generated tests and uses coverage feedback to guide the next round. Across 8,192 Defects4J methods, the pass rate rose from 49.91% with direct prompting to 78.55%.</p>
+          <div class="project-links">
+      <a href="#testart">Citation <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      <a href="https://github.com/sikygu/TestART" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
         </div>
-      </li>
-      <li>
-        <div class="timeline-date">2019.09 – 2022.04</div>
-        <div class="timeline-content">
-          <h3>M.S. in Computer Technology</h3>
-          <p class="timeline-org">Nanjing University of Science and Technology</p>
-          <p>Research focus: computer vision, multi-modal learning, and object detection.</p>
+      </article>
+      <article class="project">
+        <div class="pictogram"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></div>
+        <div class="project-info">
+          <h3>ACTesting</h3>
+          <h4>Testing text-to-image models</h4>
+          <p>ACTesting checks whether an image contains the objects and relationships named in its prompt. We evaluated it on 142,170 images from five systems.</p>
+          <div class="project-links">
+      <a href="#actesting">Citation <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      <a href="https://github.com/sikygu/ACTesting" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
         </div>
-      </li>
-    </ul>
-  </section>
-
-  <section id="publications" class="section wrap">
-    <h2>Publications</h2>
-
-    <h3 class="sub">Peer-Reviewed Publications</h3>
-    <ol class="pub-list">
-      <li>
-        <span class="pub-title">TestART: Improving LLM-based Unit Testing via Co-evolution of Automated Generation and Repair Iteration</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, Q. Zhang, K. Li, C. Fang, F. Tian, L. Zhu, J. Zhou, Z. Chen</span>
-        <span class="pub-venue">ACM Transactions on Software Engineering and Methodology (TOSEM), 2026</span>
-      </li>
-      <li>
-        <span class="pub-title">ACTesting: Automated Cross-Modal Testing Method of Text-to-Image Software</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, C. Fang, Q. Zhang, Z. Chen</span>
-        <span class="pub-venue">ACM Transactions on Software Engineering and Methodology (TOSEM), 35(7):1–24, 2026</span>
-      </li>
-      <li>
-        <span class="pub-title">TestBench: Evaluating Class-Level Test Case Generation Capability of Large Language Models</span>
-        <span class="pub-authors">Q. Zhang, Y. Shang, C. Fang, <strong>S. Gu</strong>, J. Zhou, Z. Chen</span>
-        <span class="pub-venue">Journal of Systems and Software (JSS) · arXiv:2409.17561</span>
-      </li>
-      <li>
-        <span class="pub-title">A Large-Scale Empirical Study on Fine-Tuning Large Language Models for Unit Testing</span>
-        <span class="pub-authors">Y. Shang, Q. Zhang, C. Fang, <strong>S. Gu</strong>, J. Zhou, Z. Chen</span>
-        <span class="pub-venue">Proceedings of the ACM on Software Engineering, Issue ISSTA, 2(2):1678–1700, 2025</span>
-      </li>
-      <li>
-        <span class="pub-title">A Unified RGB-T Crowd Counting Learning Framework</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, Z. Lian</span>
-        <span class="pub-venue">Image and Vision Computing, 131:104631, 2023</span>
-      </li>
-      <li>
-        <span class="pub-title">Test Case Reuse Method Based on Deep Semantic Matching</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, Z. Liu, Q. Liang, Z. Deng, X. Xiao</span>
-        <span class="pub-venue">2023 IEEE 23rd International Conference on Software Quality, Reliability and Security (QRS), 2023</span>
-      </li>
-      <li>
-        <span class="pub-title">DVTest: Deep Neural Network Visualization Testing Framework</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, Z. Zong, F. Tian, Z. Chen</span>
-        <span class="pub-venue">2023 10th International Conference on Dependable Systems and Their Applications (DSA), 2023</span>
-      </li>
-      <li>
-        <span class="pub-title">MetaA: Multi-Dimensional Evaluation of Testing Ability via Adversarial Examples in Deep Learning</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, J. Liu, Z. Hui, W. Liu, Z. Chen</span>
-        <span class="pub-venue">2022 IEEE 22nd International Conference on Software Quality, Reliability and Security (QRS), pp. 1004–1013, 2022</span>
-      </li>
-    </ol>
-
-    <h3 class="sub">Preprints, Under Review &amp; In Preparation</h3>
-    <ol class="pub-list">
-      <li>
-        <span class="pub-title">Large Language Models for Unit Testing: A Systematic Literature Review</span>
-        <span class="pub-authors">Q. Zhang, C. Fang, <strong>S. Gu</strong>, Y. Shang, Z. Chen, L. Xiao</span>
-        <span class="pub-venue">arXiv:2506.15227, 2025</span>
-      </li>
-      <li>
-        <span class="pub-title">No More Guesswork? When Does SBST Beat LLMs at Unit Test Generation</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, Q. Zhang, K. Li, C. Fang, E. T. Barr, Z. Chen</span>
-        <span class="pub-venue">IEEE Transactions on Software Engineering (TSE), under review</span>
-      </li>
-      <li>
-        <span class="pub-title">SUMMIT: Search-Based Unit Test Generation Improved by Large Language Model Integration</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, K. Li, Q. Zhang, C. He, Q. Cao, C. Fang, Z. Chen</span>
-        <span class="pub-venue">Empirical Software Engineering (EMSE), major revision</span>
-      </li>
-      <li>
-        <span class="pub-title">A Multi-Objective Unit Test Generation Method Based on Large Models and Code Pruning Techniques</span>
-        <span class="pub-authors"><strong>S. Gu</strong>, C. Fang, Q. Zhang, F. Tian, J. Zhou, Z. Chen</span>
-        <span class="pub-venue">2026 International Conference on Quality, Reliability, and Security (QRS), 2026</span>
-      </li>
-      <li>
-        <span class="pub-title">Multi-Agent LLM Collaboration for Unit Test Generation via Human-Testing-Inspired Workflows</span>
-        <span class="pub-authors">Q. Zhang, Y. Shang, <strong>S. Gu</strong>, J. Zhou, C. Fang, Z. Chen, L. Xiao</span>
-        <span class="pub-venue">arXiv:2607.09101, 2026</span>
-      </li>
-    </ol>
-  </section>
-
-  <section id="research" class="section wrap">
-    <h2>Research Topics</h2>
-    <div class="card-grid">
-      <div class="card">
-        <h3>LLM-based Unit Test Generation &amp; Repair</h3>
-        <p>Co-evolving generation and repair so LLM-written tests compile, pass, and actually catch
-        bugs (TestART), and benchmarking how well LLMs generate class-level tests (TestBench,
-        the ISSTA fine-tuning study).</p>
-      </div>
-      <div class="card">
-        <h3>Search-Based Software Testing × LLMs</h3>
-        <p>Understanding when search-based software testing (SBST) still beats LLMs at unit test
-        generation, and how to combine the two (SUMMIT) rather than treating them as competitors.</p>
-      </div>
-      <div class="card">
-        <h3>Testing AI-based Software</h3>
-        <p>Testing techniques for AI systems themselves — cross-modal testing for text-to-image
-        software (ACTesting), visualization-based testing for deep neural networks (DVTest), and
-        adversarial evaluation of testing ability (MetaA).</p>
-      </div>
+      </article>
+      <article class="project">
+        <div class="pictogram"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></div>
+        <div class="project-info">
+          <h3>SUMMIT</h3>
+          <h4>Restarting stalled search</h4>
+          <p>When evolutionary search stops finding new branches, SUMMIT asks a language model for tests that target the missing paths. Tests that run successfully rejoin the search.</p>
+          <div class="project-links">
+      <a href="#summit">Citation <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+      <a href="https://github.com/sikygu/SUMMIT" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+        </div>
+      </article></div></section>
+    <section id="news">
+    <div class="heading"><h2>News</h2></div>
+    <div class="items">
+      <ul class="dated ">
+      <li><time>Nov 2026</time><div>I gave a <a href="https://www.hiit.fi/siqi-gu-from-test-generation-to-trustworthy-repair-verification-and-feedback-for-llm-based-software" target="_blank" rel="noopener">HIIT Special Seminar</a> on how feedback from tests can help verify automated repairs.</div></li>
+      <li><time>Sep 2026</time><div>I completed my PhD in Software Engineering at Nanjing University and received the Outstanding Graduate Award.</div></li>
+      <li><time>Sep 2026</time><div><a href="https://doi.org/10.1145/3844945" target="_blank" rel="noopener">TestART</a> appeared online in <em>ACM Transactions on Software Engineering and Methodology</em>.</div></li></ul>
+      <details><summary>More news <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="dated ">
+      <li><time>2026</time><div>Our paper on <a href="#attnprobe">AttnProbe</a> was accepted at QRS 2026.</div></li>
+      <li><time>2026</time><div><a href="https://doi.org/10.1145/3768581" target="_blank" rel="noopener">ACTesting</a>, our work on testing text-to-image systems, appeared in ACM TOSEM, volume 35.</div></li>
+      <li><time>2025</time><div>We presented our <a href="https://doi.org/10.1145/3728951" target="_blank" rel="noopener">study of fine-tuning language models for unit testing</a> at ISSTA.</div></li></ul></details>
     </div>
   </section>
-
-  <section id="honors" class="section wrap">
-    <h2>Honors &amp; Awards</h2>
-    <ul class="plain-list">
-      <li><span class="year">2026</span> Expected Outstanding Graduate, Nanjing University</li>
-      <li><span class="year">2023</span> National Scholarship for Doctoral Students</li>
-      <li><span class="year">2023</span> Outstanding Graduate Student Model, Nanjing University</li>
-    </ul>
-
-    <h2 class="mt">Academic Service</h2>
-    <ul class="plain-list">
-      <li>Reviewer, <em>IEEE Transactions on Software Engineering (TSE)</em></li>
-    </ul>
+    <section id="education"><div class="heading"><h2>Appointments &amp; education</h2></div><ol class="dated career">
+      <li><time>From Mar 2027</time><div><h3>Aalto University</h3><p>Incoming HIIT Postdoctoral Fellow</p><p class="venue">Department of Computer Science, Finland · Host: Haoye Tian</p></div></li>
+      <li><time>Sep 2022 – Sep 2026</time><div><h3>Nanjing University</h3><p>PhD in Software Engineering</p><p class="venue">School of Intelligent Software and Engineering · Advisor: Zhenyu Chen</p></div></li>
+      <li><time>Feb 2025 – Feb 2026</time><div><h3>University College London</h3><p>Visiting PhD Student</p><p class="venue">China Scholarship Council Fellow · Host: Earl T. Barr</p></div></li>
+      <li><time>Sep 2019 – Apr 2022</time><div><h3>Nanjing University of Science and Technology</h3><p>MS in Computer Technology</p><p class="venue">Advisor: Zhichao Lian</p></div></li></ol></section>
+    <section id="honors"><div class="heading"><h2>Honors &amp; fellowships</h2></div><ul class="dated short">
+      <li><time>2026</time><div>Outstanding Graduate Award, Nanjing University</div></li>
+      <li><time>2024</time><div>China Scholarship Council Fellowship for Joint Doctoral Training Abroad</div></li>
+      <li><time>2023</time><div>National Scholarship for Doctoral Students</div></li>
+      <li><time>2023</time><div>Outstanding Graduate Student Role Model Award, Nanjing University</div></li></ul></section>
+  <section id="service"><div class="heading"><h2>Talks &amp; service</h2></div><ul class="dated short">
+      <li><time>2026</time><div><a href="https://www.hiit.fi/siqi-gu-from-test-generation-to-trustworthy-repair-verification-and-feedback-for-llm-based-software" target="_blank" rel="noopener">From Test Generation to Trustworthy Repair: Verification and Feedback for LLM-Based Software Engineering</a>. HIIT Special Seminar, 11 November.</div></li>
+      <li><time>2025</time><div>Reviewer for <em>IEEE Transactions on Software Engineering</em>.</div></li>
+      <li><time>2024</time><div>One of six doctoral speakers at the inaugural Women in Software Engineering Forum at ChinaSoft.</div></li></ul></section>
+  <section id="contact">
+    <div class="heading"><h2>Contact</h2></div>
+    <div><p>I welcome research collaborations on software testing, automated program repair and generative AI reliability.</p>
+      <div class="contact-links">
+      <a href="mailto:sikygu@163.com"><svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>sikygu@163.com</a>
+      <a href="https://scholar.google.com/citations?user=6x-EexEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+      <a href="https://github.com/sikygu" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+    </div>
   </section>
-
-  <section id="contact" class="section wrap">
-    <h2>Contact</h2>
-    <p>I'm happy to hear from prospective collaborators, hosts, or anyone working on software
-    testing and LLM4SE. The best way to reach me is by email.</p>
-    <ul class="contact-list">
-      <li><strong>Email:</strong> <a href="mailto:sikygu@163.com">sikygu@163.com</a></li>
-      <li><strong>Location:</strong> Nanjing, Jiangsu, China</li>
-      <li><strong>Google Scholar:</strong> <a href="https://scholar.google.com/citations?user=6x-EexEAAAAJ&hl=en" target="_blank" rel="noopener">scholar.google.com/citations?user=6x-EexEAAAAJ</a></li>
-      <li><strong>GitHub:</strong> <a href="https://github.com/sikygu" target="_blank" rel="noopener">github.com/sikygu</a></li>
-    </ul>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>© <span id="year"></span> Siqi Gu. Built with plain HTML &amp; CSS.</p>
-  </div>
-</footer>
-
+  <footer>
+    <span>© <span id="year"></span> Siqi Gu</span>
+    <span id="page-views">Total page views: <span id="busuanzi_value_site_pv">—</span></span>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
+  </footer>
+  </main>
+</div>
 <script src="js/script.js"></script>
+<script src="js/circuit.js"></script>
+<script src="js/paper-previews.js"></script>
+<script src="js/pdf-viewer.js"></script>
+<script src="js/paper-reader.js"></script>
+
 </body>
 </html>

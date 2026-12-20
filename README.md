@@ -6,10 +6,15 @@ Source for my personal academic homepage at [sikygu.github.io](https://sikygu.gi
 
 ```
 index.html          Page content (About / News / Education / Publications / Research / Honors / Contact)
-css/style.css        Styling
-js/script.js         Small nav script
+css/style.css        Layout, typography and the fixed soft iris colors
+css/circuit.css      Background animation and pause button
+js/script.js         Navigation, publication filters and visitor counts
+js/paper-previews.js Publication summaries and figures, keyed by article ID
+js/paper-reader.js   Publication cards, overview and citation controls
+js/pdf-viewer.js     PDF reader and IDs of papers with public PDFs
+assets/papers/       Public preprints named after the article IDs
 assets/profile.jpg   Profile photo
-assets/Siqi_Gu_CV.pdf CV, linked from the header
+vendor/pdfjs/        PDF.js and its license
 ```
 
 ## Local preview
